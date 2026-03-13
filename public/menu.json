@@ -1,0 +1,168 @@
+[
+  {
+    "id": "compartir",
+    "categoria": "Para Compartir",
+    "emoji": "🍽️",
+    "descripcion": "Ideal para grupos",
+    "items": [
+      { "nombre": "CHORRILLANA", "descripcion": "Papas fritas caseras, cebolla, 3 carnes (ave, cerdo, vacuno), salchichas sureñas, chorizo, huevos.", "precio": "2 pers $17.990 / 4 pers $21.990" },
+      { "nombre": "PAPA CHACRA", "descripcion": "Papas fritas caseras, carne cerdo, cebolla, champiñones, queso, choclo.", "precio": "2 pers $17.990 / 4 pers $21.990" },
+      { "nombre": "MECHADA QUESO", "descripcion": "Papas fritas caseras, carne mechada, queso, ciboulette.", "precio": "2 pers $17.990 / 4 pers $21.990" },
+      { "nombre": "PARRILLADA", "descripcion": "2 cortes de lomo, 2 cortes de pechuga, 2 prietas, 2 longanizas, 2 chunchules, 4 papas cocidas.", "precio": "$38.990" },
+      { "nombre": "CEVICHE MIXTO", "descripcion": "Salmón, camarones, palta, cebolla morada, choclo, pimentón, cilantro, jugo de limón.", "precio": "$14.990" },
+      { "nombre": "TABLA CIBOULETTE", "descripcion": "Papas rústicas, 3 mini brochetas de vacuno, 3 mini brochetas pollo con pimentón y cebolla, salsa ciboulette.", "precio": "$14.990" },
+      { "nombre": "TABLA CHEDDAR", "descripcion": "Papas rústicas, carne de vacuno, salsa de queso cheddar, ciboulette.", "precio": "$14.990" },
+      { "nombre": "TABLA CAVAPOQUE", "descripcion": "Camarones al ajillo, vacuno salteado con verduras, filetitos de pollo apanados, crunch de queso y salsa tzatziki.", "precio": "$17.490" },
+      { "nombre": "TABLA DULCE IV MEDIO", "descripcion": "Trozos de brownies, mini pancakes, bolas de helado, marshmallows, fruta de la estación y salsa de chocolate.", "precio": "$14.990" }
+    ]
+  },
+  {
+    "id": "fajitas",
+    "categoria": "Fajitas",
+    "emoji": "🌮",
+    "descripcion": "+ Papas fritas y salsa del día",
+    "items": [
+      { "nombre": "LA JUANA", "descripcion": "Lechuga, mayonesa casera, carne (cerdo, ave o vacuno), cebolla caramelizada, aceituna, champiñón.", "precio": "$5.990" },
+      { "nombre": "EL GUATÓN", "descripcion": "Lechuga, mayonesa casera, carne (cerdo, ave o vacuno), choclo, aceituna, champiñón.", "precio": "$5.990" },
+      { "nombre": "EL VITOCO", "descripcion": "Lechuga, mayonesa casera, carne (cerdo, ave o vacuno), queso, choclo, champiñón.", "precio": "$5.990" },
+      { "nombre": "EL TITÍN", "descripcion": "Lechuga, mayonesa casera, carne (cerdo, ave o vacuno), tomate, aceituna, choclo.", "precio": "$5.990" },
+      { "nombre": "EL MICHI", "descripcion": "Lechuga, mayonesa casera, choclo, aceituna, champiñón, pepinillo.", "precio": "$5.990" },
+      { "nombre": "LA MECHE", "descripcion": "Lechuga, mayonesa casera, carne mechada, choclo, champiñón, tomate.", "precio": "$6.990" }
+    ],
+    "nota": "Agregados adicionales $990 c/u: poroto verde, champiñón, ají verde, pimentón, queso, palmito, aceituna, palta, cebolla caramelizada, pepinillo, poroto negro."
+  },
+  {
+    "id": "carnes",
+    "categoria": "Carnes",
+    "emoji": "🥩",
+    "descripcion": "+ Un agregado a elección",
+    "items": [
+      { "nombre": "LOMO VETADO (300 GRS)", "precio": "$12.490" },
+      { "nombre": "LOMO VETADO EN SALSA DE CHAMPIÑONES", "precio": "$14.990" },
+      { "nombre": "ENTRAÑAS", "precio": "$15.990" },
+      { "nombre": "SUPREMA A LA PLANCHA", "precio": "$9.990" },
+      { "nombre": "SUPREMA A LA PLANCHA CON SALSA DE CHAMPIÑONES", "precio": "$11.990" },
+      { "nombre": "SALMÓN (300 GRS)", "precio": "$12.490" }
+    ],
+    "nota": "Elige tu agregado: Arroz, Papas Duquesas o Papas Fritas. Extras: Papas Rústicas $3.490 · Ensalada Mixta $3.490 · A lo Pobre $4.490 · Verduras Salteadas $3.490"
+  },
+  {
+    "id": "hamburguesas",
+    "categoria": "Hamburguesas",
+    "emoji": "🍔",
+    "descripcion": "+ Papas fritas",
+    "items": [
+      { "nombre": "ITALIANA", "descripcion": "Pan brioche, queso cheddar, tomate, palta, mayonesa.", "precio": "$8.990" },
+      { "nombre": "AMERICANA", "descripcion": "Pan brioche, queso cheddar, tomate, lechuga, salsa IV° Medio.", "precio": "$8.990" },
+      { "nombre": "MI PREFERIDA", "descripcion": "Pan brioche, queso cheddar, pepinillo, cebolla fresca, ketchup.", "precio": "$8.990" },
+      { "nombre": "CHEESE", "descripcion": "Pan brioche, queso cheddar.", "precio": "$8.990" },
+      { "nombre": "LA FIFI", "descripcion": "Pan brioche, champiñones, queso cheddar, cebolla caramelizada, salsa bbq.", "precio": "$8.990" },
+      { "nombre": "CAMPESINA", "descripcion": "Pan brioche, aros de cebolla, queso cheddar, cebolla caramelizada, salsa bbq.", "precio": "$8.990" },
+      { "nombre": "CLUB IV MEDIO ⭐", "descripcion": "Pan brioche, hamburguesa, queso cheddar, tocino, lechuga, tomate, cebolla caramelizada y salsa Club IV Medio.", "precio": "$10.990" },
+      { "nombre": "SMOKE IV MEDIO ⭐", "descripcion": "Pan brioche, hamburguesa, queso cheddar, tocino, cebolla crispy y salsa Smoke IV Medio.", "precio": "$10.990" }
+    ]
+  },
+  {
+    "id": "sandwiches",
+    "categoria": "Sándwiches",
+    "emoji": "🥖",
+    "descripcion": "Pan frica o ciabatta + Papas fritas",
+    "items": [
+      { "nombre": "ITALIANA", "descripcion": "Carne de (vacuno, cerdo o ave), tomate, palta, mayonesa.", "precio": "$8.490" },
+      { "nombre": "BARROS LUCOS", "descripcion": "Carne de (vacuno, cerdo o ave), queso.", "precio": "$8.490" },
+      { "nombre": "CHACARERO", "descripcion": "Carne de (vacuno, cerdo o ave), tomate, ají verde, porotos verdes, mayonesa.", "precio": "$8.490" },
+      { "nombre": "MECHADA", "descripcion": "Carne mechada, tomate, palta, mayonesa.", "precio": "$8.990" },
+      { "nombre": "CHACRA", "descripcion": "Carne de cerdo, choclo, champiñón, queso, cebolla caramelizada.", "precio": "$8.990" },
+      { "nombre": "A LO POBRE", "descripcion": "Carne de (vacuno, cerdo o ave), cebolla, huevo, papas fritas.", "precio": "$8.990" },
+      { "nombre": "IV MEDIO ⭐", "descripcion": "Carne de (vacuno, cerdo o ave), lechuga, tomate, champiñón, palta, cebolla, mayonesa.", "precio": "$9.990" }
+    ]
+  },
+  {
+    "id": "completos",
+    "categoria": "Completos",
+    "emoji": "🌭",
+    "descripcion": "Clase express y de refuerzo",
+    "items": [
+      { "nombre": "ITALIANO", "descripcion": "Salchicha sureña, tomate, palta, mayonesa.", "precio": "$2.490" },
+      { "nombre": "COMPLETO", "descripcion": "Salchicha sureña, tomate, palta, chucrut, mayonesa.", "precio": "$2.490" },
+      { "nombre": "DINÁMICO", "descripcion": "Salchicha sureña, tomate, palta, chucrut, salsa americana, mayonesa.", "precio": "$2.490" },
+      { "nombre": "PAPAPLETO", "descripcion": "Papas fritas, tomate, palta, mayonesa.", "precio": "$2.490" },
+      { "nombre": "ITALIANO ASS", "descripcion": "Carne de vacuno, cerdo o ave, tomate, palta, mayonesa.", "precio": "$3.490" },
+      { "nombre": "COMPLETO ASS", "descripcion": "Carne de vacuno, cerdo o ave, tomate, palta, chucrut, mayonesa.", "precio": "$3.490" },
+      { "nombre": "LUCO ASS", "descripcion": "Carne de vacuno, cerdo o ave, queso.", "precio": "$3.490" },
+      { "nombre": "MECHAPLETO", "descripcion": "Carne mechada, tomate, palta, mayonesa.", "precio": "$3.990" },
+      { "nombre": "CHACRAPLETO", "descripcion": "Carne de cerdo, champiñón, queso, choclo, cebolla.", "precio": "$3.990" }
+    ]
+  },
+  {
+    "id": "ensaladas",
+    "categoria": "Ensaladas",
+    "emoji": "🥗",
+    "descripcion": "Borrador de calorías",
+    "items": [
+      { "nombre": "ENSALADA DE POLLO", "descripcion": "Pollo, lechuga, espinaca, palta, choclo, aceitunas, quinoa.", "precio": "$8.490" },
+      { "nombre": "ENSALADA DE ATÚN", "descripcion": "Atún, lechuga, espinaca, palta, choclo, queso añejado, quinoa.", "precio": "$9.490" },
+      { "nombre": "ENSALADA DE CAMARONES", "descripcion": "Camarones, lechuga, espinaca, palta, choclo, queso añejo, quinoa.", "precio": "$9.490" },
+      { "nombre": "ENSALADA BLANCA", "descripcion": "Lechuga, palta, choclo, huevo, tomate, quesillo, espinaca.", "precio": "$9.490" },
+      { "nombre": "ENSALADA DE PALMITO", "descripcion": "Lechuga, palta, palmito.", "precio": "$4.990" }
+    ]
+  },
+  {
+    "id": "snacks",
+    "categoria": "Snacks",
+    "emoji": "🍟",
+    "descripcion": "Para picar",
+    "items": [
+      { "nombre": "SALCHIPAPA", "descripcion": "Papas caseras, salchicha sureña. Incluye salsa del día.", "precio": "$6.990" },
+      { "nombre": "PAPAS FRITAS", "descripcion": "Papas caseras. Incluye salsa del día.", "precio": "$5.990" },
+      { "nombre": "AROS DE CEBOLLA (3 UND)", "precio": "$1.200" },
+      { "nombre": "NUGGET DE POLLO (3 UND)", "precio": "$1.200" },
+      { "nombre": "EMPANADA FRITA (3 UND)", "descripcion": "Queso o Queso Camarón.", "precio": "$2.990" }
+    ]
+  },
+  {
+    "id": "bebidas",
+    "categoria": "Bebidas",
+    "emoji": "🥤",
+    "descripcion": "Clase de hidratación",
+    "items": [
+      { "nombre": "BEBIDA LATA (350 GRS)", "precio": "$2.000" },
+      { "nombre": "JUGO DE FRUTA (PULPA)", "precio": "$2.900" },
+      { "nombre": "LIMONADA", "precio": "$2.900" },
+      { "nombre": "LIMONADA MENTA JENGIBRE", "precio": "$3.200" },
+      { "nombre": "AGUA MINERAL", "precio": "$2.200" },
+      { "nombre": "TÉ VARIEDADES TWINNINGS", "precio": "$2.200" },
+      { "nombre": "AGUA DE HIERBA", "precio": "$2.000" },
+      { "nombre": "CAFÉ VARIEDADES", "precio": "$2.990" }
+    ]
+  },
+  {
+    "id": "postres",
+    "categoria": "Postres",
+    "emoji": "🍰",
+    "descripcion": "Clase tentadora",
+    "items": [
+      { "nombre": "DONAS", "precio": "$1.990" },
+      { "nombre": "MUFFIN", "precio": "$2.490" },
+      { "nombre": "TROZO DE TORTA", "precio": "$3.990" },
+      { "nombre": "PIE DE LIMÓN", "precio": "$3.990" },
+      { "nombre": "CELESTINO", "precio": "$7.990" },
+      { "nombre": "COPA DE HELADO", "precio": "$3.990" }
+    ]
+  },
+  {
+    "id": "desayunos",
+    "categoria": "Desayunos",
+    "emoji": "☕",
+    "descripcion": "Desde las 10:00 AM hasta 11:45 AM",
+    "items": [
+      { "nombre": "HUEVOS REVUELTOS + TÉ O CAFÉ", "descripcion": "3 huevos, 2 panes amasados.", "precio": "$3.990" },
+      { "nombre": "SANDWICH QUESO-JAMÓN + TÉ O CAFÉ", "descripcion": "Pan de molde, queso, jamón.", "precio": "$3.490" },
+      { "nombre": "SANDWICH 4TO MEDIO + TÉ O CAFÉ", "descripcion": "Pan de molde, queso, jamón, tomate asado.", "precio": "$3.990" },
+      { "nombre": "SANDWICH QUESO + TÉ O CAFÉ", "descripcion": "Pan de molde, queso.", "precio": "$2.990" },
+      { "nombre": "TOSTADAS CON PALTA + TÉ O CAFÉ", "descripcion": "2 tostadas de pan de molde, palta.", "precio": "$3.990" },
+      { "nombre": "BOWL DE YOGURT", "descripcion": "Yoghurt natural, granola y plátano.", "precio": "$3.990" }
+    ],
+    "nota": "Agregados c/u $1.400: Tocino, Queso, Champiñones, Palta."
+  }
+]
